@@ -11,7 +11,7 @@
 * Display the Histogram seperately as png file.
 * Browse input file again to display the updated stats and Histogram in case the file changes.
 * Display (on the GUI itself) the lines of input file which contains at least one word from the set of keywords
-### Statistics to be Displayed :
+### Statistics to be Displayed :-
 * No. of Lines
 * No. of Blank lines
 * No. of Sentences
