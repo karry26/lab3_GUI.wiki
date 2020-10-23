@@ -1,5 +1,5 @@
 ### Problem Statement :
-> **** Make a GUI having a option to take text files as input & output the results of certain queries mentioned below.
+>  **Make a GUI having a option to take text files as input & output the results of certain queries mentioned below.**
 ### Queries for GUI :-
 *  Display the Statistics of input file.
 *  Histogram of Words frequency in input file.
