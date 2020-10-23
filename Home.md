@@ -2,4 +2,5 @@
 
 This page contains Documentation of the lab3_GUI Project.
 
+[Requirements](https://github.com/karry26/lab3_GUI/wiki/Requirements)
 
