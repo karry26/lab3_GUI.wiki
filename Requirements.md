@@ -11,4 +11,4 @@
 * No. of Sentences.
 * No. of Words and Stopwords.
 * No. of words after removing Stopwords.
-* Most occuring words and Least occuring words.
+* Most occurring words and Least occurring words.
